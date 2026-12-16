@@ -253,8 +253,32 @@
                     {% if mode == "high" %}selected{% endif %}>
                     High — глубокий
                 </option>
- 
             </select>
+
+            <label for = "language">Язык общения:</label>
+
+            <select name="language" id="language">
+                <option value="russian">Русский</option>
+                <option value="english">English</option>
+                <option value="kazakh">Qazaq</option>
+                <option value="deutsch">Deutsch</option>
+            </select>
+
+            <label for = "length">Длина ответа</label>
+            
+            <select name = "length" id = "length">
+                <option value="short" {% if length == "short" %}selected{% endif %}>
+                    Short - короткий
+                </option>
+
+                <option value="medium" {% if length == "medium" %}selected{% endif %}>
+                    Medium - средний
+                </option>
+
+                <option value="long" {% if length == "long" %}selected{% endif %}>
+                    Long - длинный
+                </option>
+                </select> 
  
             <div class="input-row">
  
